@@ -979,7 +979,7 @@ STATIC FUNCTION EditTree(aTree, oTree, nAction)
          ASize(aSubarr, Len(aSubarr) - 1)
       ENDIF
       oTree:oSelected:Delete()
-   ELSEIF nAction == 10  &&.AND. oTree:oSelected:cargo != "SEPARATOR" // Edit code
+   ELSEIF nAction == 10  // .AND. oTree:oSelected:cargo != "SEPARATOR" // Edit code
       IF (aSubarr := FindTreeItem(aTree, oTree:oSelected:cargo, @nPos)) != NIL
          IF (cMethod := EditMethod(oTree:oSelected:GetText(), aSubarr[nPos, 4])) != NIL
             aSubarr[nPos, 4] := cMethod
@@ -1050,7 +1050,7 @@ FUNCTION asels_ajustar(najuste)
  nmaxbottom := octrl:nTop + octrl:nHeight
  nmaxwidth  := octrl:nWidth
  nmaxheight := octrl:nHeight
- *-nTop, nLeft, nWidth, nHeight
+ //-nTop, nLeft, nWidth, nHeight
  ncenterTop := INT(octrl:oparent:nHeight / 2)
  nCenterLeft := INT(octrl:oparent:nWidth / 2)
  IF Len(aSels) = 1
@@ -1092,7 +1092,7 @@ FUNCTION asels_ajustar(najuste)
        SetBDown(, 0, 0, 0)
       CtrlMove(oCtrl, 0, nMinTop - oCtrl:nTop, .F., .F.)
      ELSEIF nAjuste = 4
-           *-oCtrl:nBottom := nmaxBottom
+           //-oCtrl:nBottom := nmaxBottom
      ELSEIF nAjuste = 5
          // same Width
        SetBDown(, oCtrl:nLeft, oCtrl:nTop, 3)

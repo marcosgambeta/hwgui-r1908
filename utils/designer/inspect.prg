@@ -156,7 +156,7 @@ METHOD Edit(wParam, lParam) CLASS PBrowse
                     hwg_SelectFile("Imagens Files( *.jpg;*.gif;*.bmp;*.ico )", ;
                       "*.jpg;*.gif;*.bmp;*.ico")))), ;
                    IIf(!Empty(varbuf), oGet:refresh(), NIL)} //, ;
-                  *   VldBrwGet(oGet)} //, hwg_PostMessage(oBtn:handle, WM_CLOSE, 0, 0)}
+                  //   VldBrwGet(oGet)} //, hwg_PostMessage(oBtn:handle, WM_CLOSE, 0, 0)}
                   // : END LFB
             //varbuf := hwg_SelectFile("All files ( *.* )", "*.*")
             //
@@ -349,8 +349,8 @@ FUNCTION InspOpen(lShow)
    MEMVAR oDesigner
    // PRIVATE oMenuDlg := 0
 
-   *FONT oDesigner:oMainWnd:oFonti
-   *STYLE WS_POPUP + WS_VISIBLE + WS_CAPTION + WS_SIZEBOX + WS_SYSMENU;
+   //FONT oDesigner:oMainWnd:oFonti
+   //STYLE WS_POPUP + WS_VISIBLE + WS_CAPTION + WS_SIZEBOX + WS_SYSMENU;
    lShow := IIf(ValType(lShow) != "U", lShow, .T.)
    nStilo := WS_CAPTION + WS_SIZEBOX + MB_USERICON + WS_VISIBLE
    //  IIf(lShow, WS_VISIBLE, 0) //DS_SYSMODAL
@@ -680,7 +680,7 @@ STATIC FUNCTION onclick_deleteitem(oBrw)
 RETURN NIL
 
 FUNCTION ObjInspector(oObject)
-*****************************************************************************
+//***************************************************************************
    LOCAL opForm
    LOCAL oBrw
    LOCAL oBrw2
