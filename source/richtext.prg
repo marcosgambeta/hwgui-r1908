@@ -873,7 +873,7 @@ METHOD RichText:WriteCell(cText, nFontNumber, nFontSize, cAppear, cHorzAlign, ;
          // Write the body formatting codes
          ::NewFont(::nTblFntNum)
          ::SetFontSize(::nTblFntSize)
-*      ::SetFontColor(nFontColor)
+//      ::SetFontColor(nFontColor)
          ::Appearance(::cCellAppear)
          ::HAlignment(::cCellHAlign)
 
@@ -2371,9 +2371,9 @@ METHOD RichText:Wmf2Rtf(cName, aSize, nPercent)
 RETURN NIL
 */
 
-****************************************************************************
-* Funtion to load a picture using nviewlib.
-*
+// ****************************************************************************
+// * Funtion to load a picture using nviewlib.
+// *
 /*
 FUNCTION LoadPicture(cName, nWidth, nHeight, ScreenResX, ScreenResy)
 

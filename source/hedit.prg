@@ -1756,7 +1756,7 @@ STATIC FUNCTION NextFocusTab(oParent, hCtrl, nSkip)
    IF Len(oParent:aPages) > 0
       oParent:SetFocus()
       nPage := oParent:GetActivePage(@nFirst, @nLast)
-      IF !oParent:lResourceTab  && TAB without RC
+      IF !oParent:lResourceTab  // TAB without RC
          i := AScan(oParent:acontrols, {|o|o:handle == hCtrl})
          i += IIf(i == 0, nFirst, nSkip) //nLast, nSkip)
          IF i >= nFirst .AND. i <= nLast

@@ -104,10 +104,10 @@ FUNCTION main
 
 #endif
 
-*-- CLASS DEFINITION ---------------------------------------------------------
-*         Name: Barcode
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- CLASS DEFINITION ---------------------------------------------------------
+// *         Name: Barcode
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 CLASS HWG_Barcode
 #else
@@ -160,18 +160,18 @@ CLASS Barcode
 
 ENDCLASS
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: New
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: New
+// *  Description:
+// *-----------------------------------------------------------------------------
 
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:New(hDC, cText, nTop, nLeft, nWidth, nHeight, nBCodeType, nColText, nColPane, lHorz, lTransparent, nPinWidth)
 #else
 METHOD Barcode:New(hDC, cText, nTop, nLeft, nWidth, nHeight, nBCodeType, nColText, nColPane, lHorz, lTransparent, nPinWidth)
 #endif
-   
-   
+
+
 
    DEFAULT nWidth TO 200
    DEFAULT nHeight TO 20
@@ -201,10 +201,10 @@ METHOD Barcode:New(hDC, cText, nTop, nLeft, nWidth, nHeight, nBCodeType, nColTex
    RETURN Self
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: ShowBarcode
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: ShowBarcode
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:ShowBarcode()
 #else
@@ -262,10 +262,10 @@ METHOD Barcode:ShowBarcode()
    RETURN NIL
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: CreateBarcode
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: CreateBarcode
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:CreateBarcode(cCode)
 #else
@@ -344,10 +344,10 @@ METHOD Barcode:CreateBarcode(cCode)
    RETURN NIL
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitCode39
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitCode39
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitCode39(lCheck)
 #else
@@ -430,10 +430,10 @@ METHOD Barcode:InitCode39(lCheck)
    RETURN cBarra
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitCode128
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitCode128
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitCode128(cMode)
 #else
@@ -564,10 +564,10 @@ METHOD Barcode:InitCode128(cMode)
    RETURN cBarra
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitEAN13
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitEAN13
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitEAN13()
 #else
@@ -638,10 +638,10 @@ METHOD Barcode:InitEAN13()
    RETURN cadena
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitUPC
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitUPC
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitUPC(nLen)
 #else
@@ -703,10 +703,10 @@ METHOD Barcode:InitUPC(nLen)
    RETURN cadena
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitE13BL
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitE13BL
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitE13BL(nLen)
 #else
@@ -717,10 +717,10 @@ METHOD Barcode:InitE13BL(nLen)
    RETURN "101" + Replicate("0", nLen * 7) + "01010" + Replicate("0", nLen * 7) + "101"
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitCodabar
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitCodabar
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitCodabar()
 #else
@@ -749,10 +749,10 @@ METHOD Barcode:InitCodabar()
    RETURN cBarra
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitSup5
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitSup5
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitSub5()
 #else
@@ -789,10 +789,10 @@ METHOD Barcode:InitSub5()
    RETURN cBarras
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitIndustrial25
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitIndustrial25
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitIndustrial25(lCheck)
 #else
@@ -837,10 +837,10 @@ METHOD Barcode:InitIndustrial25(lCheck)
    RETURN cBarra
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitInterleave25
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitInterleave25
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitInterleave25(lMode)
 #else
@@ -903,10 +903,10 @@ METHOD Barcode:InitInterleave25(lMode)
    RETURN cBar
 
 
-*-- METHOD -------------------------------------------------------------------
-*         Name: InitIndust25
-*  Description:
-*-----------------------------------------------------------------------------
+// *-- METHOD -------------------------------------------------------------------
+// *         Name: InitIndust25
+// *  Description:
+// *-----------------------------------------------------------------------------
 #ifdef __SYGECOM__
 METHOD HWG_Barcode:InitMatrix25(lCheck)
 #else

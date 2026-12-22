@@ -589,12 +589,12 @@ STATIC w__buf
    ENDIF
 RETURN NIL
 
-*+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
-*+
-*+    Function hwg_WndGet()
-*+
-*+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
-*+
+// *+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+// *+
+// *+    Function hwg_WndGet()
+// *+
+// *+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+// *+
 FUNCTION hwg_WndGet(sout, varget, spict)
 
 LOCAL y1, x1, y2, x2, oldc
@@ -615,12 +615,12 @@ LOCAL GetList := {}
    SETCOLOR(oldc)
 RETURN IIf(LASTKEY() == 27, NIL, varget)
 
-*+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
-*+
-*+    Function hwg_WndOpen()
-*+
-*+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
-*+
+// *+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+// *+
+// *+    Function hwg_WndOpen()
+// *+
+// *+北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北
+// *+
 FUNCTION hwg_WndOpen(ysize, xsize)
 
    s_y__size := ysize
